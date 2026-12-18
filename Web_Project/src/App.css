@@ -11,16 +11,16 @@
 
 @media (min-width: 640px) {
     .login-container {
-        padding-top: 1.5rem;
-        padding-bottom: 1.5rem;
+        padding-top: 1rem;
+        padding-bottom: 1rem;
     }
 }
 
 .login-blob-1 {
     pointer-events: none;
     position: absolute;
-    right: -8rem;
-    top: -10rem;
+    right: -128px;
+    top: -160px;
     height: 450px;
     width: 450px;
     border-radius: 9999px;
@@ -30,8 +30,8 @@
 .login-blob-2 {
     pointer-events: none;
     position: absolute;
-    left: -8rem;
-    bottom: -10rem;
+    left: -128px;
+    bottom: -160px;
     height: 450px;
     width: 450px;
     border-radius: 9999px;
