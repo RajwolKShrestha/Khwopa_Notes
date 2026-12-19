@@ -1,10 +1,10 @@
 import { useState, type FormEvent } from "react";
 import {
-  FaEnvelope,
-  FaLock,
-  FaEye,
-  FaEyeSlash,
-  FaArrowRight,
+    FaEnvelope,
+    FaLock,
+    FaEye,
+    FaEyeSlash,
+    FaArrowRight,
 } from "react-icons/fa";
 import { toast } from "react-toastify";
 
@@ -54,7 +54,7 @@ function LoginForm() {
                 />
             </label>
 
-            <label htmlFor=""
+            <label
                 className="flex h-14 items-center gap-3 rounded-2xl border border-gray-300
        px-4 transition focus-within:border-blue-500 focus-within:ring-2
         focus-within:ring-blue-100 sm:h-16 sm:gap-4 sm:px-5"
@@ -107,7 +107,7 @@ function LoginForm() {
             <button
                 type="submit"
                 className="flex h-14 w-full items-center justify-center gap-4 rounded-2xl
-         bg-gradient-to-r from-[#0879f9] to-[#1680f9] text-lg font-semibold
+         bg-linear-to-r from-[#0879f9] to-[#1680f9] text-lg font-semibold
           text-white shadow-lg shadow-blue-500/20 transition duration-300 hover:-translate-y-0.5
            hover:shadow-xl active:translate-y-0 sm:h-16 sm:text-xl"
             >
