@@ -1,4 +1,6 @@
 import khwopaLogo from '../../assets/KhwopaCollegeOfEngineeringLogo.webp';
+import LoginForm from '../LoginForm';
+import { ToastContainer } from 'react-toastify';
 
 const LoginPage = () => {
     return (
@@ -22,11 +24,27 @@ const LoginPage = () => {
                             <h1 className="mb-3 text-2xl font-bold tracking-tight text-[#111827] sm:text-4xl">
                                 Welcome Back!
                             </h1>
-                            
+                            <p className="text-sm text-gray-500 sm:text-xl">
+                                Sign in to your account
+                            </p>
                         </header>
+                    </div>
+                    <LoginForm />
+                    <div
+                        className="mt-5 flex flex-wrap items-center justify-center gap-2 text-center
+                        text-sm text-gray-500 sm:mt-6 sm:text-lg"
+                    >
+                        <span>Don't have an account?</span>
+                        <a
+                            href="#signup"
+                            className="font-semibold text-blue-600 transition hover:text-blue-800"
+                        >
+                            Sign Up
+                        </a>
                     </div>
                 </section>
             </main>
+            <ToastContainer position="top-right" autoClose={3000} aria-label="Notifications" />
         </div>
     );
 };
