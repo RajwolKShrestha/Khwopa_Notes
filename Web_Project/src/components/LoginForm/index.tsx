@@ -1,4 +1,5 @@
 import { useState, type FormEvent } from "react";
+import { Link } from "react-router-dom";
 import {
     FaEnvelope,
     FaLock,
@@ -95,13 +96,13 @@ function LoginForm() {
                     Remember me
                 </label>
 
-                <a
-                    href="#forgot-password"
+                <Link
+                    to="/forgot-password"
                     className="text-sm font-medium text-blue-600 transition
            hover:text-blue-800 sm:text-lg"
                 >
                     Forgot Password?
-                </a>
+                </Link>
             </div>
 
             <button
