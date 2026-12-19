@@ -1,4 +1,4 @@
-# Notes Khwopa 📚
+# Khwopa Notes 📚
 
 A modern, responsive React web application built for Khwopa College of Engineering students to access study notes and resources seamlessly.
 
