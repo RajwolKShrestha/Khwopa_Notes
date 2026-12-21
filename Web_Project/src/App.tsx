@@ -1,11 +1,12 @@
 import './App.css'
-import LoginPage from './components/LoginPage'
+import HomePage from './components/HomePage'
 
 function App() {
 
   return (
     <>
-      <LoginPage />
+      {/* <LoginPage /> */}
+      <HomePage />
 
     </>
   )
