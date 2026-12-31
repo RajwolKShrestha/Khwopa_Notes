@@ -1,7 +1,5 @@
-// import { Link } from "react-router-dom";
-
-const Dashboard = () =>{
-    return(
+const Dashboard = () => {
+    return (
         <div>
             <main className="relative flex min-h-screen items-center justify-center overflow-hidden bg-linear-to-br from-[#edf5ff] via-[#e1edff] to-[#c4ddff] px-4 py-4 sm:py-6">
                 <div className="pointer-events-none absolute -right-32 -top-40 h-[450px] w-[450px] rounded-full bg-blue-400/20" />
@@ -9,7 +7,7 @@ const Dashboard = () =>{
                 <div className="pointer-events-none absolute right-[-100px] top-[35%] h-[350px] w-[350px] rounded-full bg-blue-300/20" />
 
                 <section
-                className="relative z-10 w-full max-w-[240px] h-full max-h-[1000px] rounded-[28px] bg-white px-6 py-6
+                    className="relative z-10 w-full h-full rounded-[28px] bg-white px-6 py-6
                     shadow-[0_20px_60px_rgba(59,130,246,0.12)] sm:px-10 sm:py-8 md:px-12"
                 >
 
@@ -21,6 +19,6 @@ const Dashboard = () =>{
             </main>
         </div>
     )
-} 
+}
 
 export default Dashboard
